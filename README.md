@@ -10,7 +10,7 @@
   <p>
     <a href="https://github.com/dhayanithin2007"><img src="https://img.shields.io/badge/GitHub-dhayanithin2007-111827?style=for-the-badge&logo=github" alt="GitHub" /></a>
     <a href="https://linkedin.com/in/dhayanithi-natarajan-83123533b"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-    <a href="https://dhayanithin2007.github.io/dhayanithi-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Explore-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://github.com/dhayanithin2007/dhayanithi-portfolio"><img src="https://img.shields.io/badge/Portfolio-Source-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   </p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=700&lines=Electrical+%26+Electronics+Engineering+Student;Web+Development+%7C+Python+%7C+Java;AI+%7C+Embedded+Systems+%7C+IoT;Renewable+Energy+%7C+Smart+Monitoring;Learning+by+building+real+projects." alt="Animated introduction" />
 </div>
